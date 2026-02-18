@@ -1,6 +1,6 @@
 ---
 name: Issue report
-about: Issue Report
+about: Report an issue for Estrogen Tweaks
 title: "[ISSUE] "
 labels: bug, good first issue
 assignees: uncreativeCultist

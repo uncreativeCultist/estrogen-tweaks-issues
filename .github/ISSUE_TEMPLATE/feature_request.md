@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: Suggest an idea for this project
+about: Suggest an idea for Estrogen Tweaks
 title: "[REQUEST] "
 labels: enhancement, good first issue
 assignees: uncreativeCultist
